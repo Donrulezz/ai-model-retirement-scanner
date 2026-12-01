@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-12-01",
  "models": [
   {
    "id": "gpt-4o-2024-08-06",
@@ -122,8 +122,8 @@
    "id": "gpt-5",
    "provider": "OpenAI",
    "shutdown": "2026-12-11",
-   "replacement": "gpt-6.1-sol",
-   "note": "OpenAI's model page says tool calling on this replacement requires the Responses API.",
+   "replacement": "gpt-6.2-sol",
+   "note": "OpenAI's gpt-6.2-sol page (read 1 Dec 2026): the API rejects reasoning effort none, so remove reasoning_effort: none from old calls; built-in tools such as web search run through the Responses API. On Azure OpenAI (version 2025-08-07) the date is 9 February 2027.",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "match": "exact"
   },
@@ -131,8 +131,8 @@
    "id": "gpt-5-2025-08-07",
    "provider": "OpenAI",
    "shutdown": "2026-12-11",
-   "replacement": "gpt-6.1-sol",
-   "note": "OpenAI's model page says tool calling on this replacement requires the Responses API.",
+   "replacement": "gpt-6.2-sol",
+   "note": "OpenAI's gpt-6.2-sol page (read 1 Dec 2026): the API rejects reasoning effort none, so remove reasoning_effort: none from old calls; built-in tools such as web search run through the Responses API.",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "match": "exact"
   },
@@ -140,8 +140,8 @@
    "id": "o3",
    "provider": "OpenAI",
    "shutdown": "2026-12-11",
-   "replacement": "gpt-6.1-sol",
-   "note": "OpenAI's model page says tool calling on this replacement requires the Responses API. On Azure OpenAI it retired earlier, on 19 November 2026.",
+   "replacement": "gpt-6.2-sol",
+   "note": "OpenAI's gpt-6.2-sol page (read 1 Dec 2026): the API rejects reasoning effort none, so remove reasoning_effort: none from old calls; built-in tools such as web search run through the Responses API. On Azure OpenAI it retired earlier, on 19 November 2026.",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "match": "exact"
   },
@@ -149,8 +149,8 @@
    "id": "o3-2025-04-16",
    "provider": "OpenAI",
    "shutdown": "2026-12-11",
-   "replacement": "gpt-6.1-sol",
-   "note": "OpenAI's model page says tool calling on this replacement requires the Responses API. On Azure OpenAI it retired earlier, on 19 November 2026.",
+   "replacement": "gpt-6.2-sol",
+   "note": "OpenAI's gpt-6.2-sol page (read 1 Dec 2026): the API rejects reasoning effort none, so remove reasoning_effort: none from old calls; built-in tools such as web search run through the Responses API. On Azure OpenAI it retired earlier, on 19 November 2026.",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "match": "exact"
   },
@@ -177,7 +177,7 @@
    "provider": "OpenAI",
    "shutdown": "2026-12-11",
    "replacement": "gpt-6-luna",
-   "note": "gpt-6-luna is a reasoning model: on Chat Completions, tool calls work only with reasoning_effort none, and temperature/top_p must go unless effort is none.",
+   "note": "gpt-6-luna is a reasoning model: on Chat Completions, tool calls work only with reasoning_effort none, and temperature/top_p must go unless effort is none. On Azure OpenAI (version 2025-08-07) the date is 9 February 2027.",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "match": "exact"
   },
@@ -194,7 +194,7 @@
    "id": "gpt-5-pro",
    "provider": "OpenAI",
    "shutdown": "2026-12-11",
-   "replacement": "gpt-6.1-sol",
+   "replacement": "gpt-6.2-sol",
    "note": "Use reasoning.mode pro on the replacement, in the Responses API.",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "match": "exact"
@@ -203,7 +203,7 @@
    "id": "gpt-5-pro-2025-10-06",
    "provider": "OpenAI",
    "shutdown": "2026-12-11",
-   "replacement": "gpt-6.1-sol",
+   "replacement": "gpt-6.2-sol",
    "note": "Use reasoning.mode pro on the replacement, in the Responses API.",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "match": "exact"
@@ -212,7 +212,7 @@
    "id": "o3-pro",
    "provider": "OpenAI",
    "shutdown": "2026-12-11",
-   "replacement": "gpt-6.1-sol",
+   "replacement": "gpt-6.2-sol",
    "note": "Use reasoning.mode pro on the replacement, in the Responses API. On Azure OpenAI it retired earlier, on 19 November 2026.",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "match": "exact"
@@ -221,7 +221,7 @@
    "id": "o3-pro-2025-06-10",
    "provider": "OpenAI",
    "shutdown": "2026-12-11",
-   "replacement": "gpt-6.1-sol",
+   "replacement": "gpt-6.2-sol",
    "note": "Use reasoning.mode pro on the replacement, in the Responses API. On Azure OpenAI it retired earlier, on 19 November 2026.",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "match": "exact"
@@ -249,7 +249,7 @@
    "provider": "OpenAI",
    "shutdown": "2027-01-06",
    "replacement": "gpt-realtime-2.1-mini",
-   "note": "",
+   "note": "On Azure OpenAI (version 2025-03-20, Preview) the date is 20 January 2027.",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "match": "exact"
   },
@@ -276,7 +276,7 @@
    "provider": "OpenAI",
    "shutdown": "2027-01-20",
    "replacement": "gpt-realtime-2.1",
-   "note": "",
+   "note": "On Azure OpenAI (version 2025-08-28) the date is 2 March 2027.",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "match": "exact"
   },
@@ -294,7 +294,7 @@
    "provider": "OpenAI",
    "shutdown": "2027-01-20",
    "replacement": "gpt-audio-1.5",
-   "note": "",
+   "note": "On Azure OpenAI (version 2025-08-28) the date is 2 March 2027.",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "match": "exact"
   },
@@ -491,8 +491,8 @@
    "id": "gpt-5.3-codex",
    "provider": "OpenAI",
    "shutdown": "2027-04-01",
-   "replacement": "gpt-6-sol",
-   "note": "",
+   "replacement": "gpt-6.2-sol",
+   "note": "OpenAI's gpt-6.2-sol page (read 1 Dec 2026): the API rejects reasoning effort none, so remove reasoning_effort: none from old calls; built-in tools such as web search run through the Responses API.",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "match": "exact"
   },
@@ -500,8 +500,8 @@
    "id": "gpt-5.1",
    "provider": "OpenAI",
    "shutdown": "2027-04-01",
-   "replacement": "gpt-6-sol",
-   "note": "",
+   "replacement": "gpt-6.2-sol",
+   "note": "OpenAI's gpt-6.2-sol page (read 1 Dec 2026): the API rejects reasoning effort none, so remove reasoning_effort: none from old calls; built-in tools such as web search run through the Responses API.",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "match": "exact"
   },
@@ -509,8 +509,8 @@
    "id": "gpt-5.1-2025-11-13",
    "provider": "OpenAI",
    "shutdown": "2027-04-01",
-   "replacement": "gpt-6-sol",
-   "note": "",
+   "replacement": "gpt-6.2-sol",
+   "note": "OpenAI's gpt-6.2-sol page (read 1 Dec 2026): the API rejects reasoning effort none, so remove reasoning_effort: none from old calls; built-in tools such as web search run through the Responses API.",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "match": "exact"
   },
@@ -839,15 +839,6 @@
    "match": "exact"
   },
   {
-   "id": "Llama-4-Maverick-17B-128E-Instruct-FP8",
-   "provider": "Microsoft Foundry",
-   "shutdown": "2026-11-19",
-   "replacement": "a current model (Microsoft names none)",
-   "note": "Date for Microsoft Foundry deployments. After it, requests return 410 Gone.",
-   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "match": "exact"
-  },
-  {
    "id": "MAI-Image-2.5-Pro",
    "provider": "Microsoft Foundry",
    "shutdown": "2026-11-24",
@@ -880,6 +871,402 @@
    "shutdown": "2026-11-30",
    "replacement": "claude-sonnet-5-5",
    "note": "The name Microsoft Foundry uses (version 1). On the Claude API, Anthropic's notice says the retirement of claude-sonnet-4-5-20250929 includes claude-sonnet-4-5, the same model's ID without a date.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "DeepSeek-V4-Flash-0731",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2026-12-03",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Preview model on Microsoft Foundry; date from Microsoft's retirement schedule. After it, requests fail. Plain DeepSeek-V4-Flash (GA) runs until 22 February 2028.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "MAI-Transcribe-2-Streaming",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2026-12-04",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Preview model on Microsoft Foundry; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Ministral-3B",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2026-12-09",
+   "replacement": "ministral-ministral-4b-instruct",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "mistral-medium-2505",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2026-12-09",
+   "replacement": "mistral-medium-3-5",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "DeepSeek-V4-Pro-0813",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2026-12-15",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Preview model on Microsoft Foundry; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "DeepSeek-V4.1-Flash",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2026-12-15",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Preview model on Microsoft Foundry; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Cohere-parse-v5",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2026-12-15",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Preview model on Microsoft Foundry; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "tts",
+   "provider": "Azure OpenAI",
+   "shutdown": "2026-12-15",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Azure OpenAI deployment names (version 001). OpenAI's own API uses tts-1, tts-1-hd and whisper-1, on other dates.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "tts-hd",
+   "provider": "Azure OpenAI",
+   "shutdown": "2026-12-15",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Azure OpenAI deployment names (version 001). OpenAI's own API uses tts-1, tts-1-hd and whisper-1, on other dates.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "whisper",
+   "provider": "Azure OpenAI",
+   "shutdown": "2026-12-15",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Azure OpenAI deployment names (version 001). OpenAI's own API uses tts-1, tts-1-hd and whisper-1, on other dates.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "FLUX-1.1-pro",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-01-05",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "FLUX.1-Kontext-pro",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-01-05",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "claude-opus-5-5-fast",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-01-15",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail. Anthropic's own API may list another date.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Phi-4",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-01-17",
+   "replacement": "microsoft--phi-4 on Foundry Managed Compute",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Phi-4-mini-instruct",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-01-17",
+   "replacement": "microsoft--phi-4 on Foundry Managed Compute",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Phi-4-mini-reasoning",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-01-17",
+   "replacement": "microsoft--phi-4 on Foundry Managed Compute",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Phi-4-multimodal-instruct",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-01-17",
+   "replacement": "microsoft--phi-4 on Foundry Managed Compute",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Phi-4-reasoning",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-01-17",
+   "replacement": "microsoft--phi-4 on Foundry Managed Compute",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "FLUX.2-flex",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-01-20",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "FLUX.2-pro",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-01-20",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "gpt-realtime-2",
+   "provider": "Azure OpenAI",
+   "shutdown": "2027-01-20",
+   "replacement": "gpt-realtime-2.1",
+   "note": "Azure OpenAI version 2026-05-06 (Preview).",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Cohere-Embed-V5-Fast",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-01-23",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Preview model on Microsoft Foundry; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Cohere-Embed-V5-Pro",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-01-23",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Preview model on Microsoft Foundry; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Kimi-K2.5",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-01-26",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Preview model on Microsoft Foundry; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "model-router",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-01-27",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Microsoft's model-router, versions 2025-05-19 and 2025-08-07 (Preview).",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "claude-opus-4-6",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-02-02",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail. Anthropic's own API may list another date.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Llama-3.3-70B-Instruct",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-02-03",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail. Microsoft moved Llama-4-Maverick from 19 November 2026 to this date.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Llama-4-Maverick-17B-128E-Instruct-FP8",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-02-03",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail. Microsoft moved Llama-4-Maverick from 19 November 2026 to this date.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Llama-4-Scout-17B-16E-Instruct",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-02-03",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail. Microsoft moved Llama-4-Maverick from 19 November 2026 to this date.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "grok-4",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-02-03",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "grok-code-fast-1",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-02-03",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Microsoft-Decision-1",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-02-04",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Preview model on Microsoft Foundry; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "claude-sonnet-4-6",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-02-10",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail. Anthropic's own API may list another date.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Cohere-rerank-v5-fast",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-02-12",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Preview model on Microsoft Foundry; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Cohere-rerank-v5-pro",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-02-12",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Preview model on Microsoft Foundry; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "cohere-command-a",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-02-15",
+   "replacement": "coherelabs-command-a-plus-05-2026 (fp8, bf16 or w4a4)",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Cohere-embed-v3-english",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-02-15",
+   "replacement": "Cohere-embed-v5-fast or Cohere-embed-v5-pro",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Cohere-embed-v3-multilingual",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-02-15",
+   "replacement": "Cohere-embed-v5-fast or Cohere-embed-v5-pro",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "mistral-document-ai-2512",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-02-15",
+   "replacement": "mistral-ocr-4-0",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Codestral-2501",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-02-15",
+   "replacement": "mistral-large-4-latest",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "mistral-small-2503",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-02-15",
+   "replacement": "mistralai-mistral-small-4-119b-2603",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "MAI-Thinking-1",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-03-02",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Preview model on Microsoft Foundry; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "DeepSeek-V4.1-Flash-1017",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-03-06",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Preview model on Microsoft Foundry; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "gpt-5-codex",
+   "provider": "Azure OpenAI",
+   "shutdown": "2027-03-17",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Azure OpenAI version 2025-09-15.",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "match": "exact"
   },
