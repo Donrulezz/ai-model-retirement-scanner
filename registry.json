@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "models": [
   {
    "id": "gpt-4o-2024-08-06",
@@ -533,6 +533,15 @@
    "match": "exact"
   },
   {
+   "id": "gpt-live-1",
+   "provider": "OpenAI",
+   "shutdown": "2027-06-01",
+   "replacement": "gpt-live-1.1",
+   "note": "",
+   "source": "https://developers.openai.com/api/docs/deprecations",
+   "match": "exact"
+  },
+  {
    "id": "gpt-3.5-turbo",
    "provider": "OpenAI",
    "shutdown": "2026-10-23",
@@ -1059,7 +1068,7 @@
    "provider": "Azure OpenAI",
    "shutdown": "2027-01-20",
    "replacement": "gpt-realtime-2.1",
-   "note": "Azure OpenAI version 2026-05-06 (Preview).",
+   "note": "Azure OpenAI version 2026-05-06 (Preview). OpenAI's own API shuts gpt-realtime-2 down on 1 June 2027 (announced 1 December 2026). Plan for the earlier date.",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "match": "exact"
   },
@@ -1294,6 +1303,15 @@
    "shutdown": "2026-12-18",
    "replacement": "gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
    "note": "",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "match": "exact"
+  },
+  {
+   "id": "gemini-4-argon",
+   "provider": "Google",
+   "shutdown": "2026-12-15",
+   "replacement": "gemini-4-carbon",
+   "note": "Gemini API: from this date Google routes requests to gemini-4-carbon and bills them at its rates instead of refusing them. Check the breaking API changes in Google's migration guide before the switch.",
    "source": "https://aistudio.google.com/docs/deprecations",
    "match": "exact"
   },
@@ -1544,7 +1562,178 @@
    "id": "gemini-2.5-flash-preview-09-2025",
    "provider": "Google",
    "shutdown": "2026-02-17",
+   "replacement": "gemini-3.5-flash-lite",
+   "note": "Already shut down: requests fail today.",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "match": "exact"
+  },
+  {
+   "id": "deep-research-pro-preview-12-2025",
+   "provider": "Google",
+   "shutdown": "2026-10-23",
+   "replacement": "deep-research-preview-04-2026",
+   "note": "Already shut down: requests fail today.",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "match": "exact"
+  },
+  {
+   "id": "antigravity-preview-05-2026",
+   "provider": "Google",
+   "shutdown": "2026-10-05",
+   "replacement": "antigravity-preview-09-2026",
+   "note": "Already shut down: requests fail today.",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "match": "exact"
+  },
+  {
+   "id": "gemini-robotics-er-1.6-preview",
+   "provider": "Google",
+   "shutdown": "2026-08-31",
+   "replacement": "gemini-robotics-er-2-preview",
+   "note": "Already shut down: requests fail today.",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "match": "exact"
+  },
+  {
+   "id": "gemini-2.5-computer-use-preview-10-2025",
+   "provider": "Google",
+   "shutdown": "2026-07-28",
+   "replacement": "gemini-3.8-flash",
+   "note": "Already shut down: requests fail today.",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "match": "exact"
+  },
+  {
+   "id": "gemini-robotics-er-1.5-preview",
+   "provider": "Google",
+   "shutdown": "2026-04-30",
+   "replacement": "gemini-robotics-er-2-preview",
+   "note": "Already shut down: requests fail today.",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "match": "exact"
+  },
+  {
+   "id": "imagen-4.0-generate-preview-06-06",
+   "provider": "Google",
+   "shutdown": "2026-02-17",
+   "replacement": "gemini-nano-banana-2.1",
+   "note": "Already shut down: requests fail today.",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "match": "exact"
+  },
+  {
+   "id": "imagen-4.0-ultra-generate-preview-06-06",
+   "provider": "Google",
+   "shutdown": "2026-02-17",
+   "replacement": "gemini-nano-banana-2.1",
+   "note": "Already shut down: requests fail today.",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "match": "exact"
+  },
+  {
+   "id": "gemini-2.0-flash-lite-preview",
+   "provider": "Google",
+   "shutdown": "2025-12-09",
+   "replacement": "gemini-3.1-flash-lite",
+   "note": "Already shut down: requests fail today.",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "match": "exact"
+  },
+  {
+   "id": "gemini-2.0-flash-lite-preview-02-05",
+   "provider": "Google",
+   "shutdown": "2025-12-09",
+   "replacement": "gemini-3.1-flash-lite",
+   "note": "Already shut down: requests fail today.",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "match": "exact"
+  },
+  {
+   "id": "gemini-live-2.5-flash-preview",
+   "provider": "Google",
+   "shutdown": "2025-12-09",
+   "replacement": "gemini-3.8-live",
+   "note": "Already shut down: requests fail today.",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "match": "exact"
+  },
+  {
+   "id": "gemini-2.0-flash-live-001",
+   "provider": "Google",
+   "shutdown": "2025-12-09",
+   "replacement": "gemini-3.8-live",
+   "note": "Already shut down: requests fail today.",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "match": "exact"
+  },
+  {
+   "id": "gemini-2.5-pro-preview-03-25",
+   "provider": "Google",
+   "shutdown": "2025-12-02",
+   "replacement": "gemini-3.8-flash",
+   "note": "Already shut down: requests fail today.",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "match": "exact"
+  },
+  {
+   "id": "gemini-2.5-pro-preview-05-06",
+   "provider": "Google",
+   "shutdown": "2025-12-02",
+   "replacement": "gemini-3.8-flash",
+   "note": "Already shut down: requests fail today.",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "match": "exact"
+  },
+  {
+   "id": "gemini-2.5-pro-preview-06-05",
+   "provider": "Google",
+   "shutdown": "2025-12-02",
+   "replacement": "gemini-3.8-flash",
+   "note": "Already shut down: requests fail today.",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "match": "exact"
+  },
+  {
+   "id": "gemini-2.5-flash-preview-05-20",
+   "provider": "Google",
+   "shutdown": "2025-11-18",
    "replacement": "gemini-3.6-flash",
+   "note": "Already shut down: requests fail today.",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "match": "exact"
+  },
+  {
+   "id": "gemini-2.0-flash-preview-image-generation",
+   "provider": "Google",
+   "shutdown": "2025-11-14",
+   "replacement": "gemini-nano-banana-2.1",
+   "note": "Already shut down: requests fail today.",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "match": "exact"
+  },
+  {
+   "id": "veo-3.0-generate-preview",
+   "provider": "Google",
+   "shutdown": "2025-11-12",
+   "replacement": "gemini-omni-1.2-flash",
+   "note": "Already shut down: requests fail today.",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "match": "exact"
+  },
+  {
+   "id": "veo-3.0-fast-generate-preview",
+   "provider": "Google",
+   "shutdown": "2025-11-12",
+   "replacement": "gemini-omni-1.2-flash",
+   "note": "Already shut down: requests fail today.",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "match": "exact"
+  },
+  {
+   "id": "imagen-3.0-generate-002",
+   "provider": "Google",
+   "shutdown": "2025-11-10",
+   "replacement": "gemini-nano-banana-2.1",
    "note": "Already shut down: requests fail today.",
    "source": "https://aistudio.google.com/docs/deprecations",
    "match": "exact"

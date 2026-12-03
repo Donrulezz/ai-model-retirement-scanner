@@ -8,15 +8,15 @@ When a provider retires a model, requests to it fail. OpenAI shuts down `gpt-4o`
 nodes whose export leaves the default model out. This scanner reads them all, offline, and can block a merge in CI.
 
 ```
-node cli.js example --today 2026-12-01
+node cli.js example --today 2026-12-03
 ```
 ```
 where                                                         model        shutdown                 move to
-example/summarize.py (line 8)                                 gpt-4o-mini  2027-01-14 (in 44 days)  gpt-6-luna
-example/support-workflow.json (Support replies > Reply model)  gpt-4.1      2027-01-14 (in 44 days)  gpt-6-luna
-example/support-workflow.json (Support replies > Transcribe call)  whisper-1    2027-02-26 (in 87 days)  gpt-transcribe or gpt-live-transcribe
+example/summarize.py (line 8)                                 gpt-4o-mini  2027-01-14 (in 42 days)  gpt-6-luna
+example/support-workflow.json (Support replies > Reply model)  gpt-4.1      2027-01-14 (in 42 days)  gpt-6-luna
+example/support-workflow.json (Support replies > Transcribe call)  whisper-1    2027-02-26 (in 85 days)  gpt-transcribe or gpt-live-transcribe
 
-3 finding(s) in 2 files, 3 due within 90 days (registry updated 2026-12-01).
+3 finding(s) in 2 files, 3 due within 90 days (registry updated 2026-12-03).
 ```
 (`example/` is in this repo: a Python file and an exported n8n workflow. The transcription node never names its model:
 n8n hardcodes `whisper-1` for it.)
@@ -88,6 +88,7 @@ so `gpt-4o-mini` can be in use without appearing in the JSON.
 | 2026-12-11 | OpenAI | `gpt-5-mini`, `gpt-5-mini-2025-08-07` | gpt-6.1-terra |
 | 2026-12-11 | OpenAI | `gpt-5`, `gpt-5-2025-08-07`, `o3`, `o3-2025-04-16`, `gpt-5-pro`, `gpt-5-pro-2025-10-06`, `o3-pro`, `o3-pro-2025-06-10` | gpt-6.2-sol |
 | 2026-12-15 | Azure OpenAI | `tts`, `tts-hd`, `whisper` | a current model (Microsoft names none) |
+| 2026-12-15 | Google | `gemini-4-argon` | gemini-4-carbon |
 | 2026-12-15 | Microsoft Foundry | `DeepSeek-V4-Pro-0813`, `DeepSeek-V4.1-Flash`, `Cohere-parse-v5` | a current model (Microsoft names none) |
 | 2026-12-18 | Google | `gemini-3.1-flash-tts-preview`, `gemini-2.5-flash-preview-tts`, `gemini-2.5-pro-preview-tts` | gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts |
 | 2027-01-05 | Microsoft Foundry | `FLUX-1.1-pro`, `FLUX.1-Kontext-pro` | a current model (Microsoft names none) |
@@ -127,6 +128,7 @@ so `gpt-4o-mini` can be in use without appearing in the JSON.
 | 2027-04-01 | OpenAI | `gpt-5.4-nano`, `gpt-5.4-nano-2026-03-17` | gpt-6-luna |
 | 2027-04-01 | OpenAI | `gpt-5.3-codex`, `gpt-5.1`, `gpt-5.1-2025-11-13` | gpt-6.2-sol |
 | 2027-05-07 | Google | `gemini-3.1-flash-lite` | gemini-3.5-flash-lite |
+| 2027-06-01 | OpenAI | `gpt-live-1` | gpt-live-1.1 |
 | 2028-05-14 | Google | `gemini-embedding-001` | gemini-embedding-2 |
 
 Sources (each entry links its own in `registry.json`):
