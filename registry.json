@@ -929,24 +929,6 @@
    "match": "exact"
   },
   {
-   "id": "DeepSeek-V4.1-Flash",
-   "provider": "Microsoft Foundry",
-   "shutdown": "2026-12-15",
-   "replacement": "a current model (Microsoft names none)",
-   "note": "Preview model on Microsoft Foundry; date from Microsoft's retirement schedule. After it, requests fail.",
-   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "match": "exact"
-  },
-  {
-   "id": "Cohere-parse-v5",
-   "provider": "Microsoft Foundry",
-   "shutdown": "2026-12-15",
-   "replacement": "a current model (Microsoft names none)",
-   "note": "Preview model on Microsoft Foundry; date from Microsoft's retirement schedule. After it, requests fail.",
-   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "match": "exact"
-  },
-  {
    "id": "tts",
    "provider": "Azure OpenAI",
    "shutdown": "2026-12-15",
@@ -997,6 +979,15 @@
    "shutdown": "2027-01-15",
    "replacement": "a current model (Microsoft names none)",
    "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail. Anthropic's own API may list another date.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Cohere-parse-v5",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-01-15",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Preview model on Microsoft Foundry; date from Microsoft's retirement schedule. After it, requests fail. Microsoft moved it from 15 December 2026 (seen 8 December 2026).",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "match": "exact"
   },
@@ -1069,24 +1060,6 @@
    "shutdown": "2027-01-20",
    "replacement": "gpt-realtime-2.1",
    "note": "Azure OpenAI version 2026-05-06 (Preview). OpenAI's own API shuts gpt-realtime-2 down on 1 June 2027 (announced 1 December 2026). Plan for the earlier date.",
-   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "match": "exact"
-  },
-  {
-   "id": "Cohere-Embed-V5-Fast",
-   "provider": "Microsoft Foundry",
-   "shutdown": "2027-01-23",
-   "replacement": "a current model (Microsoft names none)",
-   "note": "Preview model on Microsoft Foundry; date from Microsoft's retirement schedule. After it, requests fail.",
-   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "match": "exact"
-  },
-  {
-   "id": "Cohere-Embed-V5-Pro",
-   "provider": "Microsoft Foundry",
-   "shutdown": "2027-01-23",
-   "replacement": "a current model (Microsoft names none)",
-   "note": "Preview model on Microsoft Foundry; date from Microsoft's retirement schedule. After it, requests fail.",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "match": "exact"
   },
@@ -1271,11 +1244,38 @@
    "match": "exact"
   },
   {
+   "id": "DeepSeek-V4.1-Flash",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-03-06",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Preview model on Microsoft Foundry; date from Microsoft's retirement schedule. After it, requests fail. Microsoft moved it from 15 December 2026 (seen 8 December 2026).",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
    "id": "gpt-5-codex",
    "provider": "Azure OpenAI",
    "shutdown": "2027-03-17",
    "replacement": "a current model (Microsoft names none)",
    "note": "Azure OpenAI version 2025-09-15.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Cohere-Embed-V5-Fast",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-08-10",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail. Now GA; Microsoft moved them from 23 January 2027 (Preview) to this date (seen 8 December 2026).",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "Cohere-Embed-V5-Pro",
+   "provider": "Microsoft Foundry",
+   "shutdown": "2027-08-10",
+   "replacement": "a current model (Microsoft names none)",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail. Now GA; Microsoft moved them from 23 January 2027 (Preview) to this date (seen 8 December 2026).",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "match": "exact"
   },
@@ -1312,6 +1312,15 @@
    "shutdown": "2026-12-15",
    "replacement": "gemini-4-carbon",
    "note": "Gemini API: from this date Google routes requests to gemini-4-carbon and bills them at its rates instead of refusing them. Check the breaking API changes in Google's migration guide before the switch.",
+   "source": "https://aistudio.google.com/docs/deprecations",
+   "match": "exact"
+  },
+  {
+   "id": "lyria-realtime-exp",
+   "provider": "Google",
+   "shutdown": "2026-12-15",
+   "replacement": "lyria-3.5 or lyria-3-clip-preview (not real-time)",
+   "note": "Gemini API: no rerouting. Live Music API (BidiGenerateMusic) sessions fail with WebSocket close errors and REST calls return HTTP 4xx; the SDK's live.music.connect retires the same day. No real-time replacement.",
    "source": "https://aistudio.google.com/docs/deprecations",
    "match": "exact"
   },
