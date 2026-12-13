@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-13",
  "models": [
   {
    "id": "gpt-4o-2024-08-06",
@@ -51,7 +51,7 @@
    "provider": "OpenAI",
    "shutdown": "2027-01-14",
    "replacement": "gpt-6-luna",
-   "note": "Alias. OpenAI's notice lists only the dated snapshot it points to (gpt-4o-2024-08-06), so expect the alias to stop with it; pin a current model now. gpt-6-luna is a reasoning model: on Chat Completions, tool calls work only with reasoning_effort none, and temperature/top_p must go unless effort is none.",
+   "note": "Alias of gpt-4o-2024-08-06. OpenAI's deprecations page now names the alias itself, with the same shutdown date (read 13 December 2026). gpt-6-luna is a reasoning model: on Chat Completions, tool calls work only with reasoning_effort none, and temperature/top_p must go unless effort is none.",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "match": "exact"
   },
@@ -60,7 +60,7 @@
    "provider": "OpenAI",
    "shutdown": "2027-01-14",
    "replacement": "gpt-6-luna",
-   "note": "Alias. OpenAI's notice lists only the dated snapshot it points to (gpt-4o-mini-2024-07-18), so expect the alias to stop with it; pin a current model now. gpt-6-luna is a reasoning model: on Chat Completions, tool calls work only with reasoning_effort none, and temperature/top_p must go unless effort is none.",
+   "note": "Alias of gpt-4o-mini-2024-07-18. OpenAI's deprecations page now names the alias itself, with the same shutdown date (read 13 December 2026). gpt-6-luna is a reasoning model: on Chat Completions, tool calls work only with reasoning_effort none, and temperature/top_p must go unless effort is none.",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "match": "exact"
   },
@@ -69,7 +69,7 @@
    "provider": "OpenAI",
    "shutdown": "2027-01-14",
    "replacement": "gpt-6-luna",
-   "note": "Alias. OpenAI's notice lists only the dated snapshot it points to (gpt-4.1-2025-04-14), so expect the alias to stop with it; pin a current model now. gpt-6-luna is a reasoning model: on Chat Completions, tool calls work only with reasoning_effort none, and temperature/top_p must go unless effort is none.",
+   "note": "Alias of gpt-4.1-2025-04-14. OpenAI's deprecations page now names the alias itself, with the same shutdown date (read 13 December 2026). gpt-6-luna is a reasoning model: on Chat Completions, tool calls work only with reasoning_effort none, and temperature/top_p must go unless effort is none.",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "match": "exact"
   },
@@ -78,7 +78,7 @@
    "provider": "OpenAI",
    "shutdown": "2027-01-14",
    "replacement": "gpt-6-luna",
-   "note": "Alias. OpenAI's notice lists only the dated snapshot it points to (gpt-4.1-mini-2025-04-14), so expect the alias to stop with it; pin a current model now. gpt-6-luna is a reasoning model: on Chat Completions, tool calls work only with reasoning_effort none, and temperature/top_p must go unless effort is none.",
+   "note": "Alias of gpt-4.1-mini-2025-04-14. OpenAI's deprecations page now names the alias itself, with the same shutdown date (read 13 December 2026). gpt-6-luna is a reasoning model: on Chat Completions, tool calls work only with reasoning_effort none, and temperature/top_p must go unless effort is none.",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "match": "exact"
   },
@@ -929,33 +929,6 @@
    "match": "exact"
   },
   {
-   "id": "tts",
-   "provider": "Azure OpenAI",
-   "shutdown": "2026-12-15",
-   "replacement": "a current model (Microsoft names none)",
-   "note": "Azure OpenAI deployment names (version 001). OpenAI's own API uses tts-1, tts-1-hd and whisper-1, on other dates.",
-   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "match": "exact"
-  },
-  {
-   "id": "tts-hd",
-   "provider": "Azure OpenAI",
-   "shutdown": "2026-12-15",
-   "replacement": "a current model (Microsoft names none)",
-   "note": "Azure OpenAI deployment names (version 001). OpenAI's own API uses tts-1, tts-1-hd and whisper-1, on other dates.",
-   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "match": "exact"
-  },
-  {
-   "id": "whisper",
-   "provider": "Azure OpenAI",
-   "shutdown": "2026-12-15",
-   "replacement": "a current model (Microsoft names none)",
-   "note": "Azure OpenAI deployment names (version 001). OpenAI's own API uses tts-1, tts-1-hd and whisper-1, on other dates.",
-   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-   "match": "exact"
-  },
-  {
    "id": "FLUX-1.1-pro",
    "provider": "Microsoft Foundry",
    "shutdown": "2027-01-05",
@@ -1064,6 +1037,24 @@
    "match": "exact"
   },
   {
+   "id": "tts",
+   "provider": "Azure OpenAI",
+   "shutdown": "2027-01-20",
+   "replacement": "Azure Text to speech, Azure Speech DragonHD or MAI-Voice-2.1",
+   "note": "Azure OpenAI deployment names (version 001). Microsoft moved them from 15 December 2026 (seen 10 December 2026). OpenAI's own API uses tts-1 and tts-1-hd, on another date.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "tts-hd",
+   "provider": "Azure OpenAI",
+   "shutdown": "2027-01-20",
+   "replacement": "Azure Text to speech, Azure Speech DragonHD or MAI-Voice-2.1",
+   "note": "Azure OpenAI deployment names (version 001). Microsoft moved them from 15 December 2026 (seen 10 December 2026). OpenAI's own API uses tts-1 and tts-1-hd, on another date.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
    "id": "Kimi-K2.5",
    "provider": "Microsoft Foundry",
    "shutdown": "2027-01-26",
@@ -1156,18 +1147,18 @@
   {
    "id": "Cohere-rerank-v5-fast",
    "provider": "Microsoft Foundry",
-   "shutdown": "2027-02-12",
+   "shutdown": "2027-08-10",
    "replacement": "a current model (Microsoft names none)",
-   "note": "Preview model on Microsoft Foundry; date from Microsoft's retirement schedule. After it, requests fail.",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail. Now GA; Microsoft moved them from 12 February 2027 (Preview) to this date (seen 13 December 2026).",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "match": "exact"
   },
   {
    "id": "Cohere-rerank-v5-pro",
    "provider": "Microsoft Foundry",
-   "shutdown": "2027-02-12",
+   "shutdown": "2027-08-10",
    "replacement": "a current model (Microsoft names none)",
-   "note": "Preview model on Microsoft Foundry; date from Microsoft's retirement schedule. After it, requests fail.",
+   "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail. Now GA; Microsoft moved them from 12 February 2027 (Preview) to this date (seen 13 December 2026).",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "match": "exact"
   },
@@ -1222,6 +1213,15 @@
    "shutdown": "2027-02-15",
    "replacement": "mistralai-mistral-small-4-119b-2603",
    "note": "Microsoft Foundry deployment; date from Microsoft's retirement schedule. After it, requests fail.",
+   "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "match": "exact"
+  },
+  {
+   "id": "whisper",
+   "provider": "Azure OpenAI",
+   "shutdown": "2027-02-26",
+   "replacement": "gpt-transcribe or gpt-live-transcribe (translation: gpt-realtime-translate)",
+   "note": "Azure OpenAI deployment name (version 001). Microsoft moved it from 15 December 2026 (seen 10 December 2026). OpenAI's own API uses whisper-1, with the same date.",
    "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "match": "exact"
   },
@@ -1328,7 +1328,7 @@
    "id": "gemini-2.5-flash-native-audio-preview-12-2025",
    "provider": "Google",
    "shutdown": "2027-03-31",
-   "replacement": "gemini-3.8-live",
+   "replacement": "gemini-4-live",
    "note": "",
    "source": "https://aistudio.google.com/docs/deprecations",
    "match": "exact"
@@ -1354,7 +1354,7 @@
   {
    "id": "gemini-omni-1.1-flash",
    "provider": "Google",
-   "shutdown": "2026-12-03",
+   "shutdown": "2026-12-10",
    "replacement": "gemini-omni-1.2-flash",
    "note": "Gemini API: from this date Google routes requests to gemini-omni-1.2-flash and bills them at its rates instead of refusing them. Check the breaking API changes in Google's migration guide before the switch.",
    "source": "https://aistudio.google.com/docs/deprecations",
@@ -1436,7 +1436,7 @@
    "id": "imagen-4.0-generate-001",
    "provider": "Google",
    "shutdown": "2026-08-17",
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "note": "Already shut down: requests fail today.",
    "source": "https://aistudio.google.com/docs/deprecations",
    "match": "exact"
@@ -1445,7 +1445,7 @@
    "id": "imagen-4.0-ultra-generate-001",
    "provider": "Google",
    "shutdown": "2026-08-17",
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "note": "Already shut down: requests fail today.",
    "source": "https://aistudio.google.com/docs/deprecations",
    "match": "exact"
@@ -1454,7 +1454,7 @@
    "id": "imagen-4.0-fast-generate-001",
    "provider": "Google",
    "shutdown": "2026-08-17",
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "note": "Already shut down: requests fail today.",
    "source": "https://aistudio.google.com/docs/deprecations",
    "match": "exact"
@@ -1499,7 +1499,7 @@
    "id": "gemini-3.1-flash-image-preview",
    "provider": "Google",
    "shutdown": "2026-06-25",
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "note": "Already shut down: requests fail today.",
    "source": "https://aistudio.google.com/docs/deprecations",
    "match": "exact"
@@ -1625,7 +1625,7 @@
    "id": "imagen-4.0-generate-preview-06-06",
    "provider": "Google",
    "shutdown": "2026-02-17",
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "note": "Already shut down: requests fail today.",
    "source": "https://aistudio.google.com/docs/deprecations",
    "match": "exact"
@@ -1634,7 +1634,7 @@
    "id": "imagen-4.0-ultra-generate-preview-06-06",
    "provider": "Google",
    "shutdown": "2026-02-17",
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "note": "Already shut down: requests fail today.",
    "source": "https://aistudio.google.com/docs/deprecations",
    "match": "exact"
@@ -1661,7 +1661,7 @@
    "id": "gemini-live-2.5-flash-preview",
    "provider": "Google",
    "shutdown": "2025-12-09",
-   "replacement": "gemini-3.8-live",
+   "replacement": "gemini-4-live",
    "note": "Already shut down: requests fail today.",
    "source": "https://aistudio.google.com/docs/deprecations",
    "match": "exact"
@@ -1670,7 +1670,7 @@
    "id": "gemini-2.0-flash-live-001",
    "provider": "Google",
    "shutdown": "2025-12-09",
-   "replacement": "gemini-3.8-live",
+   "replacement": "gemini-4-live",
    "note": "Already shut down: requests fail today.",
    "source": "https://aistudio.google.com/docs/deprecations",
    "match": "exact"
@@ -1715,7 +1715,7 @@
    "id": "gemini-2.0-flash-preview-image-generation",
    "provider": "Google",
    "shutdown": "2025-11-14",
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "note": "Already shut down: requests fail today.",
    "source": "https://aistudio.google.com/docs/deprecations",
    "match": "exact"
@@ -1742,7 +1742,7 @@
    "id": "imagen-3.0-generate-002",
    "provider": "Google",
    "shutdown": "2025-11-10",
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "note": "Already shut down: requests fail today.",
    "source": "https://aistudio.google.com/docs/deprecations",
    "match": "exact"
@@ -1751,7 +1751,7 @@
    "id": "gemini-2.5-flash-image-preview",
    "provider": "Google",
    "shutdown": "2026-01-15",
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "note": "Already shut down: requests fail today.",
    "source": "https://aistudio.google.com/docs/deprecations",
    "match": "exact"
